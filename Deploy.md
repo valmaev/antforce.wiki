@@ -1,7 +1,8 @@
 #Deploy
 ##Description
 Deploys code on Force.com organization with following options:
-* run Apex unit tests with support of test class wildcards (via `batchTest` nested element) 
+
+* run Apex unit tests with support of test class wildcards (via `batchTest` nested element)
 * run Apex unit tests for specific test classes (via `runTest` nested element)
    * case with simultaneous usage of `batchTest` and `runTest` also supported
 * generate reports in following formats
@@ -10,6 +11,7 @@ Deploys code on Force.com organization with following options:
     * HTML Coverage
 
 It also provides integration with [TeamCity](https://www.jetbrains.com/teamcity) build server:
+
 * task automatically detects that it executed during TeamCity build
 * it provides statistics about tests and coverage via [Service Messages](https://confluence.jetbrains.com/display/TCD10/Build+Script+Interaction+with+TeamCity#BuildScriptInteractionwithTeamCity-servMsgsServiceMessages)
 
@@ -29,5 +31,6 @@ TODO: differences from Force.com Migration Tool for `testLevel`
 
 ##Examples
 TODO:
+
 * wildcards with/without runTest
 * all reports
